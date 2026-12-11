@@ -80,7 +80,7 @@ async function getAverageTemperature() {
     const startTime = performance.now();
 
     try {
-        const client = await MongoClient.connect(mongoURL, { useUnifiedTopology: true });
+        const client = await MongoClient.connect(mongoURL);
         const db = client.db(dbName);
         const collection = db.collection(collectionName);
 
