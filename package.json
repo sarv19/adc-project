@@ -1,11 +1,11 @@
 {
   "dependencies": {
     "@influxdata/influxdb-client": "^1.33.2",
-    "axios": "^1.4.0",
+    "axios": "^1.23.0",
     "csv-parser": "^3.0.0",
-    "influx": "^5.9.3",
-    "mongodb": "^7.10.0",
-    "mysql2": "^3.5.2",
+    "influx": "^5.13.3",
+    "mongodb": "^8.0.0",
+    "mysql2": "^3.27.0",
     "pg": "^8.11.1"
   },
   "engines": {
